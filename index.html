@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-error": "#ffffff",
+              "tertiary": "#462800",
+              "background": "#f8fafb",
+              "outline": "#71787d",
+              "surface": "#f8fafb",
+              "on-background": "#191c1d",
+              "primary-fixed-dim": "#96ceeb",
+              "tertiary-fixed-dim": "#f5bc7c",
+              "on-error-container": "#93000a",
+              "on-tertiary-container": "#dfa96b",
+              "on-tertiary-fixed-variant": "#653e08",
+              "tertiary-fixed": "#ffddba",
+              "surface-container": "#eceeef",
+              "error-container": "#ffdad6",
+              "on-secondary-fixed": "#101d22",
+              "on-primary-fixed-variant": "#044d65",
+              "on-surface-variant": "#40484c",
+              "inverse-surface": "#2e3132",
+              "surface-dim": "#d8dadb",
+              "surface-bright": "#f8fafb",
+              "on-primary": "#ffffff",
+              "outline-variant": "#c0c7cd",
+              "primary-container": "#004b63",
+              "primary": "#003345",
+              "secondary-fixed": "#d6e5eb",
+              "on-secondary-container": "#59676c",
+              "on-tertiary-fixed": "#2b1700",
+              "surface-container-low": "#f2f4f5",
+              "tertiary-container": "#633d07",
+              "inverse-primary": "#96ceeb",
+              "on-surface": "#191c1d",
+              "surface-variant": "#e1e3e4",
+              "surface-container-highest": "#e1e3e4",
+              "error": "#ba1a1a",
+              "secondary": "#536166",
+              "on-primary-container": "#83bad6",
+              "surface-container-high": "#e6e8e9",
+              "inverse-on-surface": "#eff1f2",
+              "secondary-container": "#d6e5eb",
+              "on-secondary-fixed-variant": "#3b494e",
+              "secondary-fixed-dim": "#bac9cf",
+              "primary-fixed": "#bfe8ff",
+              "on-tertiary": "#ffffff",
+              "on-primary-fixed": "#001f2b",
+              "on-secondary": "#ffffff",
+              "surface-container-lowest": "#ffffff",
+              "surface-tint": "#2a657e"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafb;
+            color: #191c1d;
+        }
+        .font-headline { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 h-14 w-[90%] mx-auto rounded-full mt-4 bg-slate-50/70 backdrop-blur-md dark:bg-slate-900/70 shadow-2xl shadow-slate-200/50 dark:shadow-none">
+<div class="text-lg font-extrabold tracking-tighter text-[#003345] dark:text-[#ffffff]">
+            Architectural Lens
+        </div>
+<div class="hidden md:flex items-center gap-8 font-['Manrope'] uppercase tracking-widest text-xs font-bold">
+<a class="text-[#003345] dark:text-[#ffffff] font-extrabold border-b-2 border-[#003345] pb-1 transition-all duration-300 ease-in-out hover:opacity-80" href="#">Home</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium hover:text-[#003345] dark:hover:text-[#ffffff] transition-all duration-300 ease-in-out hover:opacity-80" href="#about">About</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium hover:text-[#003345] dark:hover:text-[#ffffff] transition-all duration-300 ease-in-out hover:opacity-80" href="#contact">Contact</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium hover:text-[#003345] dark:hover:text-[#ffffff] transition-all duration-300 ease-in-out hover:opacity-80" href="#help">Help</a>
+</div>
+<button class="bg-primary text-on-primary px-5 py-2 rounded-xl text-xs font-bold uppercase tracking-widest transition-all duration-300 ease-in-out hover:opacity-80 scale-95 active:scale-90">
+            Get Started
+        </button>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center justify-center pt-20 pb-32 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-20 filter grayscale" data-alt="Modern glass skyscraper reflecting a clear blue sky with sharp geometric lines and minimalist architectural composition" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiNmmyqGvJZACC9YpaJWzWkH4V70zF64Hj5mqbhTSbTGs4p5uzUBI3KVPsg3ZR-YBzdA0X56bjDXv-NJG2t3kuTq2mmWbxNReBvsTz7giUbDGrgdefUNnA8r0PWOWXloC1XOKo9FAIvYX3K-yUCKox1x_HHS0u87CdTmFW3OxsbiA0UkZf58lWgBkUBnzcKjkwpm1V91O-k-xDmMZngSDzlI_34_mtb76W3tvMXc9EzdrtO_Aelrn-nkwTqz8bI8cARGMz3spTO76g"/>
+<div class="absolute inset-0 bg-gradient-to-tr from-surface via-transparent to-surface-container"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-6 text-center">
+<h1 class="font-headline text-5xl md:text-8xl font-extrabold tracking-tighter text-primary mb-6 leading-tight">
+                PRECISION <br/> IN DESIGN.
+            </h1>
+<p class="max-w-2xl mx-auto text-xl text-secondary mb-12 font-light leading-relaxed">
+                Capturing the intersection of structural integrity and aesthetic vision. We curate architectural environments through a lens of technical mastery.
+            </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+<button class="px-10 py-5 bg-primary text-on-primary rounded-xl font-headline font-bold text-sm tracking-widest uppercase transition-all hover:translate-y-[-2px] hover:shadow-xl">
+                    View Portfolio
+                </button>
+<button class="px-10 py-5 bg-surface-container-highest text-primary rounded-xl font-headline font-bold text-sm tracking-widest uppercase transition-all hover:bg-surface-container-high">
+                    Our Philosophy
+                </button>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-32 bg-surface" id="about">
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-20 items-center">
+<div class="order-2 md:order-1">
+<div class="h-[600px] rounded-xl overflow-hidden shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="Clean interior of a minimalist museum with stark white walls, concrete flooring, and dramatic linear skylight lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkFL84fY3NTnRBglA5g3IF2yZTNcF5z8-uQxYafq-oMXuf__a309dosM62U2HZPnXZ3S6ymsfjWJ9CZQltcPzy4tmvXX2tBMCplaQOAm5CfPC3Dt2uhv4sP7dwzNUjAqRioRbMqdvpL9V6zVprgCdPGLmeNjZH9lFSaXF-DhyTO2g1n27d0flHUzDoxSeg3yeU7MQlNq9luLKUBkd4zbiTPyrAHiYVWS0CZqmMVPBp40WKqL97j7wu22RiqyqJwerqUwqZxp6OFWyw"/>
+</div>
+</div>
+<div class="order-1 md:order-2">
+<span class="font-headline text-xs font-extrabold uppercase tracking-[0.3em] text-surface-tint mb-6 block">Our Legacy</span>
+<h2 class="font-headline text-4xl md:text-5xl font-bold text-primary mb-8 leading-tight">The Architect's <br/> Perspective.</h2>
+<div class="space-y-6 text-on-surface-variant text-lg leading-relaxed">
+<p>
+                        Architectural Lens was founded on the principle that buildings are more than just shelter; they are spatial poetry. Our team of curators and visual artists focus on the "silent spaces"—the voids that define the structure.
+                    </p>
+<p>
+                        By removing the noise of traditional design patterns, we highlight the geometric purity and material honesty of modern construction.
+                    </p>
+</div>
+<div class="mt-12 grid grid-cols-2 gap-8 border-t border-outline-variant/20 pt-12">
+<div>
+<div class="text-3xl font-headline font-extrabold text-primary">150+</div>
+<div class="text-sm font-medium text-secondary uppercase tracking-widest mt-1">Projects Curated</div>
+</div>
+<div>
+<div class="text-3xl font-headline font-extrabold text-primary">12</div>
+<div class="text-sm font-medium text-secondary uppercase tracking-widest mt-1">Design Awards</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Help Section (FAQs) -->
+<section class="py-32 bg-surface-container-low" id="help">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-20">
+<h2 class="font-headline text-4xl font-bold text-primary mb-4">Resource Center</h2>
+<p class="text-secondary max-w-xl mx-auto">Explore our guidelines and documentation to better understand our architectural methodology.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest p-10 rounded-xl transition-all hover:translate-y-[-8px] hover:shadow-2xl group">
+<span class="material-symbols-outlined text-4xl text-on-tertiary-container mb-6 block" style="font-variation-settings: 'FILL' 1;">architecture</span>
+<h3 class="font-headline text-xl font-bold text-primary mb-4">Design Standards</h3>
+<p class="text-on-surface-variant leading-relaxed mb-6">Detailed technical specifications regarding our tonal layering and spatial hierarchy systems.</p>
+<a class="text-surface-tint font-bold text-sm uppercase tracking-wider flex items-center gap-2 group-hover:gap-4 transition-all" href="#">
+                        Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest p-10 rounded-xl transition-all hover:translate-y-[-8px] hover:shadow-2xl group">
+<span class="material-symbols-outlined text-4xl text-on-tertiary-container mb-6 block" style="font-variation-settings: 'FILL' 1;">photo_camera</span>
+<h3 class="font-headline text-xl font-bold text-primary mb-4">Visual Assets</h3>
+<p class="text-on-surface-variant leading-relaxed mb-6">Access our high-resolution library of curated structural photography and textures.</p>
+<a class="text-surface-tint font-bold text-sm uppercase tracking-wider flex items-center gap-2 group-hover:gap-4 transition-all" href="#">
+                        Browse Gallery <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest p-10 rounded-xl transition-all hover:translate-y-[-8px] hover:shadow-2xl group">
+<span class="material-symbols-outlined text-4xl text-on-tertiary-container mb-6 block" style="font-variation-settings: 'FILL' 1;">support_agent</span>
+<h3 class="font-headline text-xl font-bold text-primary mb-4">Direct Support</h3>
+<p class="text-on-surface-variant leading-relaxed mb-6">One-on-one consultation with our lead curators for custom architectural visual projects.</p>
+<a class="text-surface-tint font-bold text-sm uppercase tracking-wider flex items-center gap-2 group-hover:gap-4 transition-all" href="#">
+                        Get Help <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Us Section -->
+<section class="py-32 bg-surface" id="contact">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid lg:grid-cols-5 gap-16">
+<div class="lg:col-span-2">
+<h2 class="font-headline text-4xl font-bold text-primary mb-8">Connect With Us</h2>
+<p class="text-on-surface-variant text-lg mb-12">Whether you are looking for a consultation or just want to discuss modernism, our doors are open.</p>
+<div class="space-y-8">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-surface-tint">call</span>
+<div>
+<p class="font-bold text-primary uppercase text-xs tracking-widest mb-1">Phone</p>
+<p class="text-secondary">+1 (555) ARCH-LENS</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-surface-tint">location_on</span>
+<div>
+<p class="font-bold text-primary uppercase text-xs tracking-widest mb-1">Studio</p>
+<p class="text-secondary">700 Geometry Way, Ste 402<br/>Design District, CA 90210</p>
+</div>
+</div>
+<div class="mt-12 rounded-xl overflow-hidden h-48 grayscale opacity-80 hover:grayscale-0 transition-all shadow-md">
+<img class="w-full h-full object-cover" data-alt="Minimalist top-down street map view of a modern urban development area with clean white lines" data-location="Los Angeles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcYhV_V6AcDjaoarco9e4tsfrikOFLoiNpicbgTa4w-0hB5eNlFX_RqxImDEWZ6N3qJ7DME3O6evvEKJhKN0-7h6QATqvgttMls7smhcWqqjXk9WN42O6PeEmlM0MqGFc0oVzdDGRDZX-VUr09mPzQ9Yf48AdsT-rHIMDDRbgLSh4PVN9hhbZgsm1dd6RacZOrq2XNvRk0aZcycDhdccN-Y8MDXoelFZrqN5OLwswQ1kfrIDxY8DkWJ-km249Nf9U7R3vY56ofgBqA"/>
+</div>
+</div>
+</div>
+<div class="lg:col-span-3">
+<form class="bg-surface-container-low p-8 md:p-12 rounded-xl">
+<div class="grid md:grid-cols-2 gap-8 mb-8">
+<div>
+<label class="block font-headline text-xs font-bold uppercase tracking-widest text-secondary mb-3">Name</label>
+<input class="w-full bg-surface-container-lowest border-none rounded-xl p-4 focus:ring-2 focus:ring-surface-tint/20 transition-all placeholder:text-outline-variant" placeholder="John Doe" type="text"/>
+</div>
+<div>
+<label class="block font-headline text-xs font-bold uppercase tracking-widest text-secondary mb-3">Email</label>
+<input class="w-full bg-surface-container-lowest border-none rounded-xl p-4 focus:ring-2 focus:ring-surface-tint/20 transition-all placeholder:text-outline-variant" placeholder="john@example.com" type="email"/>
+</div>
+</div>
+<div class="mb-10">
+<label class="block font-headline text-xs font-bold uppercase tracking-widest text-secondary mb-3">Message</label>
+<textarea class="w-full bg-surface-container-lowest border-none rounded-xl p-4 focus:ring-2 focus:ring-surface-tint/20 transition-all placeholder:text-outline-variant" placeholder="Tell us about your project..." rows="5"></textarea>
+</div>
+<button class="w-full py-5 bg-primary text-on-primary rounded-xl font-headline font-bold text-sm tracking-widest uppercase transition-all hover:bg-primary-container shadow-lg shadow-primary/10" type="submit">
+                            Send Inquiry
+                        </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#f2f4f5] dark:bg-slate-950 full-width py-12 transition-colors ease-out duration-200">
+<div class="w-full flex flex-col md:flex-row justify-between items-center px-12 gap-8 font-['Inter'] text-sm tracking-normal">
+<div class="text-md font-bold text-[#003345] dark:text-[#ffffff]">
+                Architectural Lens
+            </div>
+<div class="text-slate-500 dark:text-slate-400">
+                © 2024 Architectural Lens. Precision in Design.
+            </div>
+<div class="flex gap-8">
+<a class="text-slate-500 dark:text-slate-400 hover:text-[#2a657e] dark:hover:text-cyan-400 transition-colors" href="#">Privacy</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-[#2a657e] dark:hover:text-cyan-400 transition-colors" href="#">Terms</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-[#2a657e] dark:hover:text-cyan-400 transition-colors" href="#">Support</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-[#2a657e] dark:hover:text-cyan-400 transition-colors" href="#">Careers</a>
+</div>
+</div>
+</footer>
+</body></html>
